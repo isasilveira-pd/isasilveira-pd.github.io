@@ -400,7 +400,7 @@ p { max-width: 64ch; text-wrap: pretty; }
   background: color-mix(in srgb, var(--color-highlight) 18%, transparent);
   color: var(--color-accent); font-size: 0.95rem;
 }
-.todo::before { content: "Rascunho · preencher"; display: block; margin-bottom: 0.3rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+/*.todo::before { content: "Rascunho · preencher"; display: block; margin-bottom: 0.3rem; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }*/
 
 /* Próximo case */
 .next-case { padding-top: clamp(24px, 4vw, 48px); }
