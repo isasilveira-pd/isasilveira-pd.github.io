@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Identificação biométrica por palma — Isabela Silveira</title>
+  <meta name="description" content="Case: de uma tecnologia estrangeira de leitura biométrica a um produto reutilizável em vários setores. Descoberta, jornadas, backoffice, app e SDK.">
+  <meta name="theme-color" content="#EBF1F2">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Identificação biométrica por palma — case">
+  <meta property="og:description" content="Produto de identificação biométrica por palma testado em eventos, restaurante e parceiros comerciais.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Isabela Silveira — início">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z"/></svg>
+        <span class="logo__name">Isabela Silveira</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html#trabalhos" aria-current="page"><span data-text="Trabalhos">Trabalhos</span></a>
+        <a href="sobre.html"><span data-text="Sobre">Sobre</span></a>
+        <a href="#contato"><span data-text="Contato">Contato</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="case-hero" id="top">
+      <div class="container">
+        <p class="kicker reveal">Case · 2025–2026 · Fintech &amp; identificação</p>
+        <h1 class="case-title reveal" style="--d:.06s">Identificação biométrica por palma: de tecnologia estrangeira a produto reutilizável em vários setores</h1>
+        <p class="case-lead reveal" style="--d:.12s">Uma tecnologia estrangeira de leitura biométrica ainda não tinha caminho de uso no Brasil. Era preciso descobrir se ela podia servir a identificação e pagamentos, combinando experiência física e digital.</p>
+
+        <dl class="meta reveal" style="--d:.18s">
+          <div><dt>Timeline</dt><dd>V0 e V1 (2025~2026)<br>V2 (2026)</dd></div>
+          <div><dt>Meu papel</dt><dd>Senior Product Designer e designer solo do projeto</dd></div>
+          <div><dt>Time</dt><dd>Founder, Tech Lead, 2 back-ends, 1 front-end, sem PM</dd></div>
+          <div><dt>Escopo</dt><dd>Design de ponta a ponta: discovery, escopo, priorização com o time técnico, fluxos, assets e acompanhamento dos protótipos</dd></div>
+        </dl>
+        <p class="note">Conteúdo adaptado por confidencialidade: nomes de clientes, parceiros e fabricante foram omitidos e as telas não mostram marca.</p>
+
+        <figure class="shot shot--hero reveal" data-label="Imagem principal: leitor de palma, aplicativo e backoffice">
+          <img src="assets/img/biometria/hero.png" alt="Leitor biométrico de palma, aplicativo e backoffice do produto">
+        </figure>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <aside class="toc" aria-label="Nesta página"></aside>
+
+      <article class="case-body">
+
+        <section class="case-section" id="resumo" data-nav="TL;DR">
+          <span class="kicker">TL;DR</span>
+          <h2>Resumo do case</h2>
+          <div class="callout"><span class="label">Problema</span>Uma tecnologia estrangeira de leitura biométrica ainda não tinha caminho de uso no Brasil. Era preciso descobrir se ela podia servir a identificação e pagamentos, combinando experiência física e digital, num mercado variado e com muitos concorrentes por nicho.</div>
+          <div class="cards cards--2">
+            <div class="card reveal"><span class="card__num">V0 e V1</span><p>Conseguimos adaptar a tecnologia aos contextos brasileiros, sem restringir o produto a um único setor?</p></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">V2</span><p>Como evoluir um dispositivo que só identificava usuários para atuar em contextos com transações financeiras, sem que a transação aconteça pelo dispositivo?</p></div>
+          </div>
+          <h3>Resultados</h3>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">POC 01 · Eventos</span><p>Acesso em eventos de tecnologia em SP.</p>
+              <div class="stat" style="margin-top:1rem"><span class="stat__num" data-count="150" data-prefix="+">+150</span><span class="stat__label">biometrias coletadas</span></div></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">POC 02 · Restaurante</span><p>Identificação e comanda em uma noite de experimentação.</p>
+              <div class="stats" style="grid-template-columns:1fr 1fr;margin-top:1rem">
+                <div class="stat"><span class="stat__num" data-count="90">90</span><span class="stat__label">usuários únicos</span></div>
+                <div class="stat stat--hl"><span class="stat__num" style="font-size:clamp(1.6rem,3vw,2.1rem)">R$ 7.900</span><span class="stat__label">em vendas</span></div>
+              </div></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">POC 03 · Parceiros</span><p>Escalabilidade testada com 2 parceiros (transportes e software house).</p>
+              <div class="stat" style="margin-top:1rem"><span class="stat__num" data-count="2">2</span><span class="stat__label">parceiros</span></div></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="contexto" data-nav="Contexto">
+          <span class="kicker">Contexto</span>
+          <h2>Na palma da mão, uma nova parceria entre Brasil e China surge</h2>
+          <div class="prose">
+            <p>O time de produtos já explorava soluções biométricas e de identidade descentralizadas havia muitos anos; esse era um caminho que desejávamos seguir. Até que, um dia, surgiu uma novidade na companhia: um dispositivo físico chinês que realizava leituras biométricas. Por captar a palma da mão, era mais rápido, mais seguro e menos invasivo do que a biometria facial.</p>
+            <p>Já tínhamos uma ideia e uma visão de futuro, e agora também contávamos com um hardware capaz de nos ajudar. A grande pergunta era: como criar, no contexto brasileiro, uma experiência que integrasse o físico e o digital e pudesse ser escalada para múltiplos negócios?</p>
+          </div>
+        </section>
+
+        <section class="case-section" id="desafios" data-nav="Desafios">
+          <span class="kicker">Desafios</span>
+          <h2>Desbloqueando a experiência para fluxos que fogem de limites geográficos</h2>
+          <div class="prose">
+            <p>No final de 2025, tínhamos um novo hardware para explorar e experiência prévia com controle de acesso em eventos, festivais de música e feiras de tecnologia. O desafio era transformar tudo isso em um produto real.</p>
+            <p>Além dessa questão, encontramos as primeiras barreiras. Na China, o cenário é estruturado em torno de uma entidade estatal centralizadora (responsável pela gestão de identidades, pelo setor financeiro etc.), e uma única fonte é usada para consultar os dados dos usuários. No Brasil, tudo se tornou mais complexo: era preciso captar os usuários do zero e, no setor financeiro, havia diversos subsetores (credoras, adquirentes e subadquirentes etc.) e empresas concorrentes (bancos, IPs etc.) que fazem parte do ecossistema de pagamentos do país.</p>
+          </div>
+          <div class="callout"><span class="label">Decisão em grupo · V0</span>Deixar os pagamentos como uma visão futura e focar na exploração das capacidades do produto como identificador de pessoas.</div>
+          <figure class="shot reveal" data-label="Imagem do contexto: leitor e cenário de uso">
+            <img src="assets/img/biometria/contexto.png" alt="Leitor biométrico de palma em uso">
+          </figure>
+
+          <h3>V0: prova de conceito em evento</h3>
+          <div class="prose">
+            <p>A V0 consistiu na integração de um SDK fechado, desenvolvido pela empresa que criou o leitor físico, a um produto preexistente, pelo qual também fui responsável pela construção e design, voltado ao credenciamento e à gestão de pessoas em eventos e ambientes. A iniciativa serviu como prova de conceito (PoC) para apresentar a novidade ao mercado em um evento com data marcada e, essencialmente, demonstrá-la a potenciais leads.</p>
+            <p>Os processos de design consistiram em liderar as equipes de ambos os produtos para se integrarem e construir a versão que seria levada ao evento.</p>
+          </div>
+          <figure class="shot reveal" data-label="Imagem da V0 no evento">
+            <img src="assets/img/biometria/v0.png" alt="Versão V0 integrada ao produto de credenciamento">
+          </figure>
+
+          <h3>V1: virada de chave</h3>
+          <div class="prose">
+            <p>Na V1, tivemos uma virada de chave. Com uma nova mentalidade e os resultados promissores da feira (<strong>mais de 15 leads qualificados</strong>), avançamos na exploração do produto como um ecossistema independente. Também obtivemos acesso ao novo dispositivo (agora um PoS com novo formato), a novas APIs do fabricante chinês e encontramos um novo parceiro para fabricar o dispositivo no Brasil.</p>
+          </div>
+          <div class="callout"><span class="label">Nova questão norteadora</span>"Como construir uma experiência agnóstica de nichos de mercado?"</div>
+        </section>
+
+        <section class="case-section" id="processo-1" data-nav="Processo #1">
+          <span class="kicker">Processo #1</span>
+          <h2>Exploração técnica de como biometrias são captadas e associadas a um usuário</h2>
+          <div class="prose">
+            <p>Os primeiros dois meses da V1 foram um bate-bola entre design e tech. Junto com o tech lead, começamos a exploração das restrições de API do fabricante do hardware. Elas se organizavam em quatro blocos: registro das biometrias, terminais físicos, aplicações e servidores (base de dados própria ou exclusiva para o lead).</p>
+          </div>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">01</span><h3>Registro das biometrias</h3></div>
+            <div class="card reveal" style="--d:.06s"><span class="card__num">02</span><h3>Terminais físicos</h3></div>
+            <div class="card reveal" style="--d:.12s"><span class="card__num">03</span><h3>Aplicações</h3></div>
+            <div class="card reveal" style="--d:.18s"><span class="card__num">04</span><h3>Servidores</h3></div>
+          </div>
+          <figure class="shot reveal" data-label="Planilha de restrições de API">
+            <img src="assets/img/biometria/planilha-api.png" alt="Planilha de restrições de API"><figcaption><strong>Planilha</strong> com as restrições de API do fabricante.</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Percebi que esses blocos eram os pilares do registro e da validação de uma biometria e que qualquer experiência precisaria se encaixar neles. Mapeei o que cada pilar exigia do usuário e do operador/terminal e identifiquei de quais deles cada etapa da jornada dependia.</p>
+          </div>
+          <figure class="shot reveal" data-label="Blocos com requisitos de cada pilar">
+            <img src="assets/img/biometria/pilares-requisitos.png" alt="Blocos com requisitos de cada pilar"><figcaption><strong>Blocos com requisitos</strong> por pilar.</figcaption>
+          </figure>
+          <div class="callout callout--solved"><span class="label">Decisão de design</span>Essa análise orientou a definição das jornadas e do escopo. Em vez de começar pelas telas e adaptar a tecnologia depois, tomei decisões de design com base nos limites reais do produto, reduzindo o retrabalho com a engenharia.</div>
+        </section>
+
+        <section class="case-section" id="processo-2" data-nav="Processo #2">
+          <span class="kicker">Processo #2</span>
+          <h2>Bastidores da operação: controlando biometrias, dispositivos e aplicações</h2>
+          <div class="prose">
+            <p>Com o mapeamento, também precisávamos responder à questão norteadora: para criar um produto agnóstico, precisaríamos de outros blocos, como Licenciados, Credenciais de API e Perfis (Whitelabels, Desenvolvedores e ADM do Backoffice). Esses blocos foram identificados a partir do levantamento de leads. Com autorização, categorizei os interessados por setor e possibilidade de uso.</p>
+          </div>
+          <figure class="shot reveal" data-label="Pesquisa e filtro de leads">
+            <img src="assets/img/biometria/leads-filtro.png" alt="Pesquisa e filtro de leads"><figcaption><strong>Pesquisa e filtro de leads</strong> por setor e possibilidade de uso.</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Sem amarras a setores específicos, criamos uma solução escalável para múltiplas empresas, parceiros comerciais e até organizações governamentais. Como? Dando a cada organização autonomia para criar suas próprias aplicações e credenciais de API, além de manter sua própria base de armazenamento de biometrias.</p>
+          </div>
+        </section>
+
+        <section class="case-section" id="backoffice" data-nav="Outcome #1">
+          <span class="kicker">Outcome #1</span>
+          <h2>Backoffice simplificado para gestão customizada</h2>
+          <div class="prose">
+            <p>Com as limitações técnicas compreendidas e mapeadas, pudemos avançar para a definição da camada de usabilidade do software. Todos os insumos apontavam para a mesma direção: criar uma área gerenciável pela empresa, com permissões para que os licenciados pudessem criar suas aplicações e registrar seus terminais, vinculando-os à base e à aplicação desejada.</p>
+            <p>Nessa etapa, nosso principal perfil de usuário era o de gestores de aplicação, fossem eles internos da companhia ou integrantes das equipes técnicas dos leads. Em resumo, esses gestores podiam definir como o produto seria usado no contexto de cada licenciado.</p>
+          </div>
+          <figure class="shot reveal" data-label="Mapeamento de usuários">
+            <img src="assets/img/biometria/mapeamento-users.png" alt="Mapeamento de usuários"><figcaption><strong>Mapeamento de usuários</strong> do backoffice.</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Depois de compreender os usuários, avancei para a construção das jornadas de uso. Para cada funcionalidade, as operações CRUD (operações básicas) traziam propostas para uma experiência fluida e atendiam às especificações técnicas, como os campos obrigatórios da API.</p>
+          </div>
+          <figure class="shot reveal" data-label="Exemplo de jornada de uso">
+            <img src="assets/img/biometria/jornada.png" alt="Exemplo de jornada de uso"><figcaption><strong>Exemplo de jornada</strong> de uso.</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Com a base técnica e as jornadas definidas, avançamos para a ideação e materialização da solução. Em parceria com o desenvolvedor front-end, desenhei o backoffice por blocos e estruturamos uma biblioteca de componentes reutilizáveis em React, com apoio do MCP do Figma. Ainda não era um Design System, mas essa abordagem ajudou a manter consistência entre as telas e a aproximar design e implementação.</p>
+          </div>
+          <div class="callout callout--solved"><span class="label">Entrega</span>Um ecossistema completo de backoffice, acompanhado de assets de design para o front-end e jornadas que orientaram o desenvolvimento das camadas de interface e backend.</div>
+          <figure class="shot reveal" data-label="Telas-chave do backoffice (sem detalhes de marca)">
+            <img src="assets/img/biometria/backoffice.png" alt="Telas-chave do backoffice (sem detalhes de marca)"><figcaption><strong>Telas-chave do backoffice</strong>, sem detalhes de marca.</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="sdk" data-nav="Outcome #2">
+          <span class="kicker">Outcome #2</span>
+          <h2>SDK próprio com jornadas, branding e whitelabel próprio</h2>
+          <div class="prose">
+            <p>Após muitas negociações e solicitações, o SDK do novo terminal foi liberado para que criássemos uma versão própria. Ajustamos as jornadas e a identidade visual, acrescentamos animações para tornar o produto mais fluido e corrigimos bugs e aprimoramos o controle de erros.</p>
+          </div>
+          <figure class="shot reveal" data-label="Protótipo do SDK">
+            <img src="assets/img/biometria/sdk.png" alt="Protótipo do SDK"><figcaption><strong>Protótipo do SDK</strong> no terminal.</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="impacto" data-nav="Impacto">
+          <span class="kicker">Impacto</span>
+          <h2>Em 2026</h2>
+          <div class="stats">
+            <div class="stat stat--hl reveal"><span class="stat__num" data-count="13">13</span><span class="stat__label">dispositivos</span></div>
+            <div class="stat reveal" style="--d:.07s"><span class="stat__num" data-count="8">8</span><span class="stat__label">aplicações</span></div>
+            <div class="stat reveal" style="--d:.14s"><span class="stat__num" data-count="320" data-prefix="+">+320</span><span class="stat__label">biometrias únicas</span></div>
+            <div class="stat reveal" style="--d:.21s"><span class="stat__num" data-count="8500" data-prefix="+">+8.500</span><span class="stat__label">eventos de uso</span></div>
+          </div>
+          <figure class="shot reveal" data-label="Catracas e demonstrações">
+            <img src="assets/img/biometria/catracas-demos.png" alt="Catracas e demonstrações"><figcaption><strong>Catracas e demos</strong> em uso.</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="feedbacks" data-nav="Feedbacks">
+          <span class="kicker">Feedbacks</span>
+          <h2>O que disseram os usuários</h2>
+          <p class="soft">Relato de um dos usuários atestando o funcionamento e impressionado com a novidade:</p>
+          <blockquote class="quote reveal">
+            <p>"Foi muito maneiro. Nunca tinha visto isso da gente chegar aqui e ele fazer leitura da nossa mão. Aí pra pegar bebida ele lê a nossa mão e pra sair você bota a mão pra pagar. É inacreditável. O futuro chegou, estamos vivendo o cyberpunk."</p>
+            <cite>Usuário em uma das provas de conceito</cite>
+          </blockquote>
+          <div class="todo">Vídeo da fala do usuário: insira aqui (ex.: &lt;video&gt; em assets/img/biometria/feedback.mp4).</div>
+        </section>
+      </article>
+    </div>
+
+    <section class="container next-case reveal">
+      <a class="next-case__link" href="case-payoffice.html">
+        <span><span class="kicker">Próximo case</span><span class="next-case__title">Payoffice</span></span>
+        <span class="arrow-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container reveal reveal--lg">
+      <p class="footer__cta">Vamos conversar?</p>
+      <a class="footer__mail u-link" href="mailto:isabela.wdev@gmail.com">isabela.wdev@gmail.com</a>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Isabela Silveira</span>
+        <nav class="footer__links" aria-label="Redes">
+          <a class="u-link" href="https://www.linkedin.com/in/isabela-silveira/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="u-link" href="https://www.figma.com/@isabelasilveira" target="_blank" rel="noopener">Figma</a>
+          <a class="u-link" href="https://medium.com/@isabela.silveira" target="_blank" rel="noopener">Medium</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

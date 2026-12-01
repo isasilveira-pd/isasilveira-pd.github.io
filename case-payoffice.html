@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payoffice — Isabela Silveira</title>
+  <meta name="description" content="Case: solução para distribuição de comissões para beneficiários da cadeia de vendas, com split configurável e rastreável.">
+  <meta name="theme-color" content="#EBF1F2">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Payoffice — case">
+  <meta property="og:description" content="Split de pagamento configurável e rastreável para repasse de comissões.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html" aria-label="Isabela Silveira — início">
+        <svg class="logo__mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0 L14.6 9.4 L24 12 L14.6 14.6 L12 24 L9.4 14.6 L0 12 L9.4 9.4 Z"/></svg>
+        <span class="logo__name">Isabela Silveira</span>
+      </a>
+      <nav class="nav" aria-label="Principal">
+        <a href="index.html#trabalhos" aria-current="page"><span data-text="Trabalhos">Trabalhos</span></a>
+        <a href="sobre.html"><span data-text="Sobre">Sobre</span></a>
+        <a href="#contato"><span data-text="Contato">Contato</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo">
+    <section class="case-hero" id="top">
+      <div class="container">
+        <p class="kicker reveal">Case · BaaS · B2B</p>
+        <h1 class="case-title reveal" style="--d:.06s">Payoffice</h1>
+        <p class="case-lead reveal" style="--d:.12s">Solução para distribuição de comissões para beneficiários da cadeia de vendas.</p>
+
+        <dl class="meta reveal" style="--d:.18s">
+          <div><dt>Função</dt><dd>Product Designer</dd></div>
+          <div><dt>Problema</dt><dd>O repasse de comissões era lento, manual e sujeito a erros fiscais.</dd></div>
+          <div><dt>Solução</dt><dd>Uma funcionalidade de split configurável e rastreável, que tornou instantâneo o pagamento das comissões.</dd></div>
+          <div><dt>Impacto</dt><dd>Deu origem ao core de split de pagamento em novos produtos.</dd></div>
+        </dl>
+
+        <figure class="shot shot--hero reveal" data-label="Imagem principal do Payoffice">
+          <img src="assets/img/payoffice/hero.png" alt="Telas do Payoffice">
+        </figure>
+      </div>
+    </section>
+
+    <div class="container case-layout">
+      <aside class="toc" aria-label="Nesta página"></aside>
+
+      <article class="case-body">
+
+        <section class="case-section" id="contexto" data-nav="Contexto">
+          <span class="kicker">Contexto</span>
+          <h2>Automatizar repasses complexos e reduzir riscos fiscais</h2>
+          <div class="prose">
+            <p>O sistema de pagadoria surgiu para automatizar repasses complexos e reduzir riscos fiscais, evitando que a incorporadora arque com impostos sobre valores destinados a comissionados.</p>
+          </div>
+        </section>
+
+        <section class="case-section" id="objetivos" data-nav="Objetivos">
+          <span class="kicker">Objetivos (alto nível)</span>
+          <h2>Conciliar o parceiro e a visão do produto</h2>
+          <p class="soft">Os objetivos nascem da conciliação entre necessidades do parceiro e a visão estratégica do produto, com foco em mercados fora de grandes centros.</p>
+          <div class="cards cards--2">
+            <div class="card reveal"><span class="card__num">01</span><p>Oferecer um produto customizável para as necessidades atuais da incorporadora do parceiro (principalmente fiscais).</p></div>
+            <div class="card reveal" style="--d:.07s"><span class="card__num">02</span><p>Ser a base de evolução para um novo CRM no mercado.</p></div>
+            <div class="card reveal" style="--d:.14s"><span class="card__num">03</span><p>Atender a gama de clientes que não possuem CRM de vendas e precisam apenas da feature de comissionamento.</p></div>
+            <div class="card reveal" style="--d:.21s"><span class="card__num">04</span><p>Melhor controle fiscal, gerando benefício para o corretor que cria uma conta bancária para recebimento da comissão.</p></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="mercado" data-nav="Mercado">
+          <span class="kicker">Mercado (concorrentes)</span>
+          <h2>Cada concorrente é forte em um ponto diferente</h2>
+          <div class="prose">
+            <p>Em geral, os concorrentes atuam de forma bastante distinta, e cada um tem uma característica que o torna forte em relação aos outros. Foi feito um benchmark para separar prós e contras, classificando vertentes para o nosso contexto e o nosso posicionamento como produto.</p>
+          </div>
+          <figure class="shot reveal" data-label="Benchmark de concorrentes">
+            <img src="assets/img/payoffice/mercado.png" alt="Quadro de benchmark de concorrentes">
+            <figcaption><strong>Benchmark.</strong> Prós e contras por vertente.</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="desafios" data-nav="Desafios">
+          <span class="kicker">Desafios</span>
+          <h2>Transações financeiras exigem cuidado extra</h2>
+          <p class="soft">É preciso reforçar que se trata de transações financeiras, então os desafios também se refletem na iniciativa de BaaS (Banking as a Service) como um todo.</p>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">01</span><p>Onboarding das incorporadoras e documentos obrigatórios para cadastro na plataforma.</p></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">02</span><p>Integração inicial obrigatória com o CRM usado pela incorporadora, recebendo informações por webhook.</p></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">03</span><p>Lidar com as restrições dos serviços financeiros terceirizados, como Pix, boleto e cartão.</p></div>
+          </div>
+          <figure class="shot reveal" data-label="Desafio 2: verificação de parâmetros do webhook">
+            <img src="assets/img/payoffice/webhook.png" alt="Parâmetros do webhook consultados para criar as interfaces">
+            <figcaption><strong>Desafio 2:</strong> verificação de parâmetros do webhook (consultados para criar as interfaces).</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="valor" data-nav="Valor (product fit)">
+          <span class="kicker">Product fit (solução B2B)</span>
+          <h2>Quem ganha o quê</h2>
+          <div class="prose">
+            <p>Como product designer em uma software house, é comum trabalhar em soluções originadas por ideias de stakeholders, demandas de mercado ou oportunidades trazidas por parceiros. Nesses casos, busco mapear claramente os envolvidos e os ganhos para cada parte, e muitas vezes esse material serve de base para marketing ou propostas comerciais.</p>
+          </div>
+          <div class="cards">
+            <div class="card reveal">
+              <span class="card__num">Usuário final</span>
+              <p>Recebedor dos valores repassados por meio do split de pagamento.</p>
+              <div class="pills"><span class="pill">Controle das comissões</span><span class="pill">Conta bancária do parceiro</span><span class="pill">Pagamento instantâneo</span><span class="pill">Agilidade do Pix</span></div>
+            </div>
+            <div class="card reveal" style="--d:.08s">
+              <span class="card__num">Cliente B2B</span>
+              <p>Incorporadora que gere a plataforma de maneira segura, simples e efetiva.</p>
+              <div class="pills"><span class="pill">Transparência nas vendas</span><span class="pill">Praticidade nos repasses</span><span class="pill">Split configurável</span><span class="pill">Redução de custos fiscais</span></div>
+            </div>
+            <div class="card reveal" style="--d:.16s">
+              <span class="card__num">Empresa</span>
+              <p>Adição de produto que expande o portfólio de soluções financeiras oferecidas ao mercado.</p>
+              <div class="pills"><span class="pill">Awareness</span><span class="pill">Aumento da base banking</span><span class="pill">Solução reutilizável</span><span class="pill">Core para outras funções</span></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="case-section" id="processo" data-nav="Processo">
+          <span class="kicker">Processo</span>
+          <h2>Três atividades decidiram se o produto era viável</h2>
+          <div class="prose">
+            <p>O processo girou em torno de três atividades principais, que determinariam se o produto era viável ou não: integração com o CRM imobiliário, estruturação de contas bancárias e definição do fluxo de divisão financeira.</p>
+            <p>Cada atividade tinha um foco diferente: a primeira envolvia uma pesquisa aprofundada sobre a integração com o CRM, a segunda tratava da logística dentro da nossa estrutura bancária, e a terceira envolvia o mapeamento de lacunas e a definição de regras para a distribuição.</p>
+          </div>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">1º</span><h3>Uso de CRM de vendas</h3><p>Coletar informações sobre o CRM utilizado, restrições de integração técnica e anotações da documentação.</p></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">2º</span><h3>Estruturando a conta bancária</h3><p>Compreender a estrutura bancária por trás do projeto, pesando prós e contras de cada opção (conta master ou conta única).</p></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">3º</span><h3>Fluxo de divisão (splits)</h3><p>Desenhar o fluxo definindo entradas e saídas de caixa, ordem de distribuição aos beneficiários e taxas operacionais.</p></div>
+          </div>
+
+          <h3>1. Uso de CRM de vendas</h3>
+          <div class="prose">
+            <p>Pesquisa aprofundada sobre como um CRM opera, entendendo que no mercado imobiliário brasileiro existe um produto que detém um monopólio, gerenciando tudo desde o primeiro contato com o comprador até o fechamento da venda, direcionando os fundos para a conta do desenvolvedor.</p>
+            <p>A pesquisa mostrou que, para empresas que utilizam CRM, precisamos de webhooks que tragam as listagens imobiliárias disponíveis e os detalhes da venda: qual unidade, quem comprou, quem vendeu, valores e parcelas de pagamento.</p>
+          </div>
+          <div class="callout callout--solved"><span class="label">Problemas resolvidos</span>Base de documentação para apoiar a estrutura de back-end, entendimento das limitações tecnológicas e mapeamento das lacunas de cenários para clientes sem CRM.</div>
+          <figure class="shot reveal" data-label="Entendendo as ações do produto (usuário vs cliente)">
+            <img src="assets/img/payoffice/acoes-produto.png" alt="Ações do produto para usuário e cliente">
+            <figcaption><strong>Entendendo as ações do produto</strong> (usuário vs cliente).</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Quando as empresas têm CRM contratado, os dados de desenvolvimento, como unidades, valores e disponibilidade de apartamentos, são preenchidos pelo webhook do CRM. Para os demais clientes, é possível usar o nosso produto e registrar manualmente os imóveis a serem vendidos.</p>
+          </div>
+          <figure class="shot reveal" data-label="Gerenciamento dos empreendimentos (UI Admin)">
+            <img src="assets/img/payoffice/admin-empreendimentos.png" alt="Interface administrativa de gerenciamento de empreendimentos">
+            <figcaption><strong>Gerenciamento dos empreendimentos</strong> (UI Admin).</figcaption>
+          </figure>
+
+          <h3>2. Estrutura da conta</h3>
+          <div class="prose">
+            <p>Definir essa estrutura bancária foi essencial para o bom funcionamento do produto e da logística de negócios. Existem duas opções de conta: a "conta bolsão", que consolida todos os fundos recebidos, e a "conta única", geralmente uma conta menor associada a uma única transação recebida.</p>
+            <p>Como designer de produto, avaliei os dois tipos de conta, os cenários de uso, os prós e contras e a aplicação dos resultados ao modelo de negócios do produto. O resultado foi a criação de contas únicas associadas a cada empreendimento imobiliário, aumentando o controle sobre o fluxo financeiro dos valores de vendas recebidos e pagos das unidades de um edifício.</p>
+          </div>
+          <div class="callout callout--solved"><span class="label">Problemas resolvidos</span>Definição da estrutura da conta a ser desenvolvida pelo back-end e mapeamento de cenários para gestão de contas.</div>
+          <figure class="shot reveal" data-label="Saldo disponível por empreendimento (contas unitárias)">
+            <img src="assets/img/payoffice/saldo-empreendimento.png" alt="Saldo disponível por empreendimento">
+            <figcaption><strong>Saldo disponível por empreendimento</strong> (estrutura de contas unitárias).</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Para cada empreendimento, há uma lista de vendas de apartamentos realizadas, e as divisões geradas consomem o valor da conta diretamente associada a ele. Se não houver saldo para o pagamento da comissão de uma das unidades vendidas, é preciso depositar fundos para completar o valor necessário.</p>
+          </div>
+          <figure class="shot reveal" data-label="Funcionalidade de adição de saldo">
+            <img src="assets/img/payoffice/adicao-saldo.png" alt="Funcionalidade de adição de saldo">
+            <figcaption><strong>Funcionalidade de adição de saldo</strong> (garantindo o split corretamente).</figcaption>
+          </figure>
+
+          <h3>3. Fluxo de divisão</h3>
+          <div class="prose">
+            <p>Com as informações de vendas (CRM) e a conta receptora (estrutura da conta) resolvidas, o próximo passo foi definir como ocorreria a distribuição monetária entre os envolvidos na venda do imóvel.</p>
+            <p>Minha tarefa foi definir o fluxo de distribuição: como começa (gatilho do webhook de vendas), os descontos sobre os valores (taxas operacionais e bancárias), a distribuição aos beneficiários (Pix para contas pré-cadastradas) e o sistema de validação (aprovação ou rejeição daquela divisão).</p>
+          </div>
+          <div class="callout callout--solved"><span class="label">Problemas resolvidos</span>Sistema de gestão de divisão: se o saldo corresponde à comissão dos beneficiários e o que fazer quando não corresponde.</div>
+          <figure class="shot reveal" data-label="Funcionamento da distribuição">
+            <img src="assets/img/payoffice/distribuicao.png" alt="Fluxo de funcionamento da distribuição">
+            <figcaption><strong>Funcionamento da distribuição</strong> (como a comissão é repassada).</figcaption>
+          </figure>
+          <div class="prose" style="margin-top:1.4rem">
+            <p>Para empresas sem CRM que desejam usar o produto, foi criado um modelo simplificado de geração de vendas em quatro etapas: informações do comprador, seleção da unidade ou empreendimento pré-cadastrado, opções de preço de venda e parcelas, e, por fim, regras de comissão e beneficiários.</p>
+          </div>
+          <figure class="shot reveal" data-label="Sistema de cobrança de comissão (etapas da feature)">
+            <img src="assets/img/payoffice/cobranca-comissao.png" alt="Etapas da feature de cobrança de comissão">
+            <figcaption><strong>Sistema de cobrança de comissão</strong> (UI das etapas da feature).</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="resultados" data-nav="Resultados">
+          <span class="kicker">Resultados e impacto</span>
+          <h2>O núcleo do produto virou base de outros produtos</h2>
+          <div class="prose">
+            <p>O principal resultado ainda está em andamento: o produto está em funcionamento há cerca de dois meses com pequenos clientes, o que permite ver como ele se comporta com vendas de médio valor, validar as regulamentações de contas segundo as regras brasileiras e refletir sobre as lacunas para o avanço do produto.</p>
+            <p>O impacto está se mostrando maior do que o esperado. Primeiro, o mesmo produto está sendo reimaginado para outros contextos, <strong>além do mercado imobiliário</strong>. Segundo, abriu uma gama de oportunidades em relação aos CRMs. Por fim, o <strong>núcleo do produto (divisão financeira)</strong> está servindo de base para outros produtos, como sistemas de vendas internacionais (outras moedas para BRL) e gateways de pagamento.</p>
+          </div>
+          <figure class="shot reveal" data-label="Impacto do sistema de split (core de novos produtos)">
+            <img src="assets/img/payoffice/impacto-split.png" alt="Core de split de pagamento reutilizado em novos produtos">
+            <figcaption><strong>Impacto do sistema de split</strong> (core de novos produtos).</figcaption>
+          </figure>
+        </section>
+
+        <section class="case-section" id="design" data-nav="Design (épicos)">
+          <span class="kicker">Design (épicos)</span>
+          <h2>Além do planejamento, a entrega para o time de desenvolvimento</h2>
+          <div class="prose">
+            <p>Além do planejamento do produto, foram entregues definições logísticas, mapeamentos de estrutura e outros épicos. Também houve atuação extensa como UI Designer. Os pontos abaixo tratam especificamente desse tipo de entrega ao time de devs.</p>
+          </div>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">1º</span><h3>Fluxos</h3><p>Mais que base da experiência do usuário, funcionam como bússola logística para orientar a estrutura que sustenta o produto, especialmente no back-end.</p>
+              <ul class="bullets"><li>Onboarding de conta</li><li>Cadastro de empreendimento</li><li>Logística de split (regras)</li><li>Aprovação do split (interface)</li></ul></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">2º</span><h3>Componentes</h3><p>A chave para a consistência foi começar pelos componentes recorrentes da interface: menus, tabelas, formulários com fases, inputs com suas variantes e mais.</p>
+              <div class="stat" style="margin-top:1rem"><span class="stat__num" data-count="25" data-prefix="~">~25</span><span class="stat__label">componentes, com incontáveis variantes</span></div></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">3º</span><h3>Comunicação (e-mail)</h3><p>Os e-mails funcionam como um canal extra para notificar sobre o produto, além do que é visível no painel do administrador.</p>
+              <ul class="bullets"><li>Fluxo de e-mails do onboarding e do 2FA</li><li>Fluxo de e-mails para ações da pagadoria</li></ul></div>
+          </div>
+          <figure class="shot reveal" data-label="Entregas de design: fluxos, componentes e e-mails">
+            <img src="assets/img/payoffice/design-epicos.png" alt="Entregas de design: fluxos, componentes e e-mails">
+          </figure>
+        </section>
+      </article>
+    </div>
+
+    <section class="container next-case reveal">
+      <a class="next-case__link" href="case-accesspass.html">
+        <span><span class="kicker">Próximo case</span><span class="next-case__title">Accesspass</span></span>
+        <span class="arrow-btn" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12h16M14 6l6 6-6 6"/></svg></span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contato">
+    <div class="container reveal reveal--lg">
+      <p class="footer__cta">Vamos conversar?</p>
+      <a class="footer__mail u-link" href="mailto:isabela.wdev@gmail.com">isabela.wdev@gmail.com</a>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> Isabela Silveira</span>
+        <nav class="footer__links" aria-label="Redes">
+          <a class="u-link" href="https://www.linkedin.com/in/isabela-silveira/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="u-link" href="https://www.figma.com/@isabelasilveira" target="_blank" rel="noopener">Figma</a>
+          <a class="u-link" href="https://medium.com/@isabela.silveira" target="_blank" rel="noopener">Medium</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
