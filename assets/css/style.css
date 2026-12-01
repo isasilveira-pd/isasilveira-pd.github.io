@@ -315,7 +315,7 @@ p { max-width: 64ch; text-wrap: pretty; }
 .case-body { min-width: 0; }
 .case-section { padding-bottom: clamp(56px, 8vw, 104px); scroll-margin-top: calc(var(--header-h) + 24px); }
 .case-section > .kicker { display: block; margin-bottom: 0.9rem; }
-.case-section > h2 { margin-bottom: 1.3rem; max-width: 22ch; }
+.case-section > h2 { margin-bottom: 1.3rem; }
 .case-section h3 { margin: 2.4rem 0 0.8rem; }
 .case-section p + p { margin-top: 1rem; }
 .case-section > p, .case-section .prose p { color: color-mix(in srgb, var(--color-text) 92%, var(--color-bg)); }
@@ -327,8 +327,7 @@ p { max-width: 64ch; text-wrap: pretty; }
 
 /* Blocos */
 .callout {
-  margin-top: 1.6rem; padding: 1.4rem 1.6rem; max-width: 64ch;
-  border-radius: var(--radius-m); background: var(--color-highlight); color: var(--color-on-highlight);
+  margin-top: 1.6rem; padding: 1.4rem 1.6rem; border-radius: var(--radius-m); background: var(--color-highlight); color: var(--color-on-highlight);
 }
 .callout .label { display: block; margin-bottom: 0.35rem; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
 .callout--solved { background: color-mix(in srgb, var(--color-highlight) 28%, var(--color-surface)); border-left: 4px solid var(--color-accent); border-radius: 4px var(--radius-m) var(--radius-m) 4px; }
