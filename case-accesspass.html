@@ -45,9 +45,9 @@
 
         <dl class="meta reveal" style="--d:.18s">
           <div><dt>Função</dt><dd>Product Designer</dd></div>
-          <div><dt>Problema</dt><dd><span class="todo" style="margin:0;padding:.4rem .7rem">Uma frase</span></dd></div>
-          <div><dt>Solução</dt><dd><span class="todo" style="margin:0;padding:.4rem .7rem">Uma frase</span></dd></div>
-          <div><dt>Impacto</dt><dd><span class="todo" style="margin:0;padding:.4rem .7rem">Uma frase</span></dd></div>
+          <div><dt>Problema</dt><dd>Baixa segurança no acesso de colaboradores a locais privados.</dd></div>
+          <div><dt>Solução</dt><dd>Um sistema de credenciais com validação facial.</dd></div>
+          <div><dt>Impacto</dt><dd>Produto escalável, de alto nível, usado por grandes marcas.</dd></div>
         </dl>
 
         <figure class="shot shot--hero reveal" data-label="Imagem principal do Accesspass">
@@ -60,43 +60,120 @@
       <aside class="toc" aria-label="Nesta página"></aside>
 
       <article class="case-body">
+
         <section class="case-section" id="contexto" data-nav="Contexto">
           <span class="kicker">Contexto</span>
-          <h2>Por que este produto existiu</h2>
-          <div class="todo">Contexto do produto e do negócio. Copie e adapte o texto do case Accesspass do seu portfolio atual (Framer).</div>
+          <h2>Uma seletiva de fornecedores com prazo curto</h2>
+          <div class="prose">
+            <p>A oportunidade surgiu pelo time comercial, para participar da seleção de fornecedores de tecnologia do festival The Town. A diretoria optou por concorrer na categoria de credenciamento e controle de acesso.</p>
+            <p>O prazo era curto e pré-definido: apresentar o conceito e, depois, um MVP funcional com pelo menos 30 usuários. A solução deveria ser ágil, sem foco em estrutura ou interfaces definitivas, pois seria descartada após o evento.</p>
+          </div>
         </section>
 
         <section class="case-section" id="objetivos" data-nav="Objetivos">
-          <span class="kicker">Objetivos</span>
+          <span class="kicker">Objetivos (alto nível)</span>
           <h2>O que precisava dar certo</h2>
-          <div class="todo">3 a 4 objetivos de alto nível.</div>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">01</span><p>Sistema ágil, com pouca necessidade de intervenção da equipe de suporte presencial.</p></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">02</span><p>Suportar um alto fluxo de colaboradores.</p></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">03</span><p>Ter infraestrutura com backups e consultas em local sem conexão com a internet.</p></div>
+          </div>
+        </section>
+
+        <section class="case-section" id="mercado" data-nav="Mercado">
+          <span class="kicker">Mercado (concorrentes)</span>
+          <h2>Concorrentes experientes em grandes eventos</h2>
+          <div class="prose">
+            <p>Os concorrentes eram empresas já experientes em grandes eventos, como Rock in Rio e shows em estádios. A empresa era novata nesse segmento.</p>
+          </div>
         </section>
 
         <section class="case-section" id="desafios" data-nav="Desafios">
           <span class="kicker">Desafios</span>
           <h2>O que tornou o problema difícil</h2>
-          <div class="todo">Restrições técnicas, de operação em ambientes privados e de segurança.</div>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">01</span><p>Lidar com a ausência de registro dos colaboradores na base de dados, exigindo uma alternativa de cadastro simplificada.</p></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">02</span><p>Entender como a solução se comunicaria com o hardware, especialmente na autenticação biométrica.</p></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">03</span><p>Oferecer suporte humano e presencial para o credenciamento nas catracas.</p></div>
+          </div>
         </section>
 
         <section class="case-section" id="processo" data-nav="Processo">
           <span class="kicker">Processo</span>
-          <h2>Como cheguei à solução</h2>
-          <div class="todo">As atividades principais do processo, com "Problemas resolvidos" por etapa e imagens de apoio.</div>
-          <figure class="shot reveal" data-label="Fluxo de credenciamento">
-            <img src="assets/img/accesspass/credenciamento.png" alt="Fluxo de credenciamento">
+          <h2>Etapas não lineares, adaptadas a novas oportunidades de negócio</h2>
+
+          <h3>MVP Festival The Town (julho de 2023)</h3>
+          <div class="prose">
+            <p>Entrada e vitória na seletiva de fornecedores, com prazo de menos de um mês antes do evento. O foco era um cadastro facilitado e a liberação de grande volume de usuários, usando uma base de colaboradores já existente via API.</p>
+          </div>
+          <div class="callout callout--solved"><span class="label">Problemas resolvidos</span>Pendências cadastrais tratadas por e-mail em massa, acessos fraudulentos bloqueados por análise facial e um sistema de acompanhamento com backup local em tablets para coordenadores.</div>
+          <div class="callout"><span class="label">Requisitos técnicos</span>Compatibilidade com catracas com leitores faciais, tablets como alternativa para registros manuais e sincronização em tempo real das entradas e saídas.</div>
+          <figure class="shot reveal" data-label="MVP Festival The Town: cadastro, catracas e tablets">
+            <img src="assets/img/accesspass/the-town.png" alt="MVP do Festival The Town">
+          </figure>
+
+          <h3>Hub de Escritórios em SP (maio de 2024 até hoje)</h3>
+          <div class="prose">
+            <p>Aplicação do sistema em um grande hub de inovação onde várias empresas dividem o espaço. O projeto se dividiu em três partes: aplicativo mobile, sistema de gerenciamento web e dashboard de estatísticas.</p>
+          </div>
+          <div class="callout callout--solved"><span class="label">Problemas resolvidos</span>Controle preciso de dias e horários de acesso, autonomia das empresas para cadastrar colaboradores e arquitetura replicável para outros setores.</div>
+
+          <h3>Gestão de ambientes internos (em andamento)</h3>
+          <div class="prose">
+            <p>Ampliar o controle de acesso a salas, auditórios e fóruns, com aplicativo em NFC e dispositivos físicos de aproximação.</p>
+          </div>
+
+          <h3>Sistema de gerenciamento (painel da Master Account)</h3>
+          <div class="prose">
+            <p>Permite que colaboradores e visitantes acessem os ambientes com segurança, em datas e horários definidos por cada empresa. Resolve a gestão de perfis (master, empresa e colaborador), o envio de convites para visitantes e a aprovação de solicitações de convites.</p>
+          </div>
+          <figure class="shot reveal" data-label="Painel da Master Account">
+            <img src="assets/img/accesspass/master-account.png" alt="Painel de gerenciamento da Master Account">
+          </figure>
+
+          <h3>Dashboard analítica</h3>
+          <div class="prose">
+            <p>Oferece acompanhamento em tempo real por meio de gráficos, que revelam erros de acesso e padrões de liberação de credenciais. Também ajuda a mapear o controle de permissões e as dificuldades no uso do sistema.</p>
+          </div>
+          <figure class="shot reveal" data-label="Dashboard analítica">
+            <img src="assets/img/accesspass/dashboard.png" alt="Dashboard analítica de acessos">
           </figure>
         </section>
 
         <section class="case-section" id="resultados" data-nav="Resultados">
           <span class="kicker">Resultados e impacto</span>
-          <h2>O que mudou</h2>
-          <div class="todo">Resultados, números autorizados e o que ainda não se sabe.</div>
+          <h2>Do festival ao hub de escritórios</h2>
+
+          <h3>MVP Festival The Town</h3>
+          <div class="stats">
+            <div class="stat reveal"><span class="stat__num" data-count="5">5</span><span class="stat__label">postos de entrada, exclusivos para colaboradores</span></div>
+            <div class="stat reveal" style="--d:.07s"><span class="stat__num" data-count="25">25</span><span class="stat__label">dias de ação (14 antes, 3 durante e 7 depois do evento)</span></div>
+            <div class="stat stat--hl reveal" style="--d:.14s"><span class="stat__num" data-count="25" data-suffix=" mil">25 mil</span><span class="stat__label">colaboradores usando o sistema diariamente</span></div>
+          </div>
+
+          <h3>Hub de Escritórios em SP</h3>
+          <div class="stats">
+            <div class="stat reveal"><span class="stat__num" data-count="600" data-prefix="+">+600</span><span class="stat__label">empresas registradas, em média</span></div>
+            <div class="stat reveal" style="--d:.07s"><span class="stat__num" data-count="3">3</span><span class="stat__label">meses de uso contínuo desde maio de 2024</span></div>
+            <div class="stat stat--hl reveal" style="--d:.14s"><span class="stat__num" data-count="3350">3.350</span><span class="stat__label">colaboradores, em média</span></div>
+          </div>
         </section>
 
-        <section class="case-section" id="design" data-nav="Design">
-          <span class="kicker">Design</span>
-          <h2>Entregas</h2>
-          <div class="todo">Fluxos, componentes e comunicação entregues ao time.</div>
+        <section class="case-section" id="design" data-nav="Design (épicos)">
+          <span class="kicker">Design (épicos)</span>
+          <h2>Além do planejamento do produto</h2>
+          <div class="prose">
+            <p>Além do planejamento do produto, foram entregues definições logísticas, mapeamentos de estrutura e atuação extensa como UI Designer.</p>
+          </div>
+          <div class="cards">
+            <div class="card reveal"><span class="card__num">1º</span><h3>Fluxos</h3>
+              <ul class="bullets"><li>Onboarding de colaboradores</li><li>Cadastro de empresas</li><li>Integração entre hardware e software</li><li>Gestão de ambientes</li></ul></div>
+            <div class="card reveal" style="--d:.08s"><span class="card__num">2º</span><h3>Componentes</h3><p>Componentes do admin (web) e do aplicativo, organizados separadamente.</p></div>
+            <div class="card reveal" style="--d:.16s"><span class="card__num">3º</span><h3>Comunicação (e-mail)</h3><p>Fluxos de cadastro e autenticação, além de e-mails para ações com colaboradores e convidados.</p></div>
+          </div>
+          <figure class="shot reveal" data-label="Entregas de design: fluxos, componentes e e-mails">
+            <img src="assets/img/accesspass/design-epicos.png" alt="Entregas de design: fluxos, componentes e e-mails">
+          </figure>
         </section>
       </article>
     </div>
