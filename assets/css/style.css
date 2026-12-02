@@ -230,18 +230,18 @@ p { max-width: 64ch; text-wrap: pretty; }
 @keyframes spin { to { transform: translate(-50%, -50%) rotate(360deg); } }
 
 .cover--pay { background: var(--color-inverse-bg); }
-.cover--pay::before {
+/*.cover--pay::before {
   inset: 0;
   background:
     linear-gradient(var(--color-highlight), var(--color-highlight)) 10% 26% / 58% 10% no-repeat,
     linear-gradient(var(--color-line), var(--color-line)) 10% 48% / 38% 10% no-repeat,
     linear-gradient(var(--color-accent), var(--color-accent)) 10% 70% / 24% 10% no-repeat;
 }
-.cover--pay::after { width: 22%; aspect-ratio: 1; right: 9%; top: 50%; transform: translateY(-50%); border-radius: 50%; border: 6px solid var(--color-highlight); }
+.cover--pay::after { width: 22%; aspect-ratio: 1; right: 9%; top: 50%; transform: translateY(-50%); border-radius: 50%; border: 6px solid var(--color-highlight); }*/
 
 .cover--access { background: var(--color-line); }
-.cover--access::before { width: 34%; height: 74%; left: 50%; bottom: 0; transform: translateX(-50%); border-radius: 999px 999px 0 0; background: var(--color-text); }
-.cover--access::after { width: 20%; height: 52%; left: 50%; bottom: 0; transform: translateX(-50%); border-radius: 999px 999px 0 0; background: var(--color-highlight); }
+/*.cover--access::before { width: 34%; height: 74%; left: 50%; bottom: 0; transform: translateX(-50%); border-radius: 999px 999px 0 0; background: var(--color-text); }
+.cover--access::after { width: 20%; height: 52%; left: 50%; bottom: 0; transform: translateX(-50%); border-radius: 999px 999px 0 0; background: var(--color-highlight); }*/
 
 /* ---------- Sobre (resumo na home) ---------- */
 .about-teaser { display: grid; grid-template-columns: 0.55fr 1.45fr; gap: clamp(24px, 5vw, 72px); align-items: start; }
