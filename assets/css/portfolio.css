@@ -230,8 +230,6 @@ html[lang=en] .ch.pay h1{font-size:calc(var(--h1)*.86)}
 @media(max-width:350px){.nav .links a{padding:0 8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;translate:none}.js .road ol::before{transform:none!important}}
 @media print{.nav,.toc,.atalhos{display:none}.js .rv{opacity:1;translate:none}}
-/* Aviso só para leitores de tela */
-.so{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 /* Página 404 */
 html[lang="pt-BR"] .v-en,html[lang=en] .v-pt{display:none}
 .e404{min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:140px 0 80px}.e404 h1{font-size:var(--display);line-height:.9;letter-spacing:-.03em;margin:24px 0 40px;text-wrap:balance}
