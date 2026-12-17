@@ -1,26 +1,39 @@
-<!doctype html>
-<html lang="pt-BR">
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="dark">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Página não encontrada — Isabela Silveira</title>
-  <meta name="robots" content="noindex">
-  <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-  <!-- Caminhos absolutos: o 404 pode ser exibido em qualquer URL.
-       Se o site ficar em um repositório de projeto (usuario.github.io/portfolio/),
-       troque "/assets" por "/portfolio/assets" e "/index.html" por "/portfolio/index.html". -->
-  <link rel="stylesheet" href="/assets/css/tokens.css">
-  <link rel="stylesheet" href="/assets/css/style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Página não encontrada · Isabela Silveira</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="/assets/img/logo-claro.png">
+<link rel="stylesheet" href="/assets/css/portfolio.css">
+<script>/* inglês se o endereço for /en/ ou se o navegador não estiver em português */
+if(location.pathname.startsWith('/en/')||!/^pt/i.test(navigator.language)){document.documentElement.lang='en';document.title='Page not found · Isabela Silveira'}</script>
 </head>
 <body>
-  <main class="notfound">
-    <div class="container">
-      <p class="kicker">Erro 404</p>
-      <h1 class="hero__title" style="max-width:12ch">Essa página não existe.</h1>
-      <p class="hero__lead" style="margin-left:0">O endereço pode ter mudado ou ter um erro de digitação.</p>
-      <div class="hero__cta" style="margin-left:0"><a class="btn" href="/index.html">Voltar ao início <span class="arrow" aria-hidden="true">→</span></a></div>
-    </div>
-  </main>
+<div class="v-pt" lang="pt-BR">
+<nav class="nav" aria-label="Principal">
+  <a class="brand" href="/" aria-label="Isabela Silveira, início"><img src="/assets/img/logo-escuro.png" alt="" width="23" height="24"><span>Isabela Silveira</span></a>
+  <div class="links"><a href="/#trabalhos">Trabalhos</a><a href="/sobre.html">Sobre</a><a href="/#contato">Contato</a></div>
+  <div class="tools"><a href="/en/" lang="en" aria-label="English"><svg class="flag" viewBox="0 0 20 20" aria-hidden="true"><path fill="#012169" d="M0 0h20v20H0z"/><path stroke="#fff" stroke-width="4" d="m0 0 20 20M20 0 0 20"/><path stroke="#c8102e" stroke-width="1.600" d="m0 0 20 20M20 0 0 20"/><path stroke="#fff" stroke-width="6.400" d="M10 0v20M0 10h20"/><path stroke="#c8102e" stroke-width="3.600" d="M10 0v20M0 10h20"/></svg><span>English</span></a></div>
+</nav>
+<main class="e404"><div class="wrap">
+  <p class="mono">(404) — PÁGINA NÃO ENCONTRADA</p>
+  <h1>Essa página<br>não existe.</h1>
+  <p class="x">O endereço pode ter mudado ou ter um erro de digitação.</p>
+  <div class="ir"><a class="cta" href="/">Voltar ao início</a><a class="cta" href="/#trabalhos">Ver trabalhos</a></div>
+</div></main></div>
+<div class="v-en" lang="en">
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="/en/" aria-label="Isabela Silveira, home"><img src="/assets/img/logo-escuro.png" alt="" width="23" height="24"><span>Isabela Silveira</span></a>
+  <div class="links"><a href="/en/#trabalhos">Work</a><a href="/en/sobre.html">About</a><a href="/en/#contato">Contact</a></div>
+  <div class="tools"><a href="/" lang="pt-BR" aria-label="Português"><svg class="flag" viewBox="3 0 14 14" aria-hidden="true"><path fill="#009c3b" d="M0 0h20v14H0z"/><path fill="#ffdf00" d="m10 1.600 8 5.400-8 5.400L2 7z"/><circle cx="10" cy="7" r="2.900" fill="#002776"/></svg><span>Português</span></a></div>
+</nav>
+<main class="e404"><div class="wrap">
+  <p class="mono">(404) — PAGE NOT FOUND</p>
+  <h1>This page<br>doesn’t exist.</h1>
+  <p class="x">The address may have changed or been mistyped.</p>
+  <div class="ir"><a class="cta" href="/en/">Back to home</a><a class="cta" href="/en/#trabalhos">See my work</a></div>
+</div></main></div>
 </body>
 </html>

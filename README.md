@@ -1,43 +1,47 @@
-# Portfólio — Isabela Silveira
+# Portfolio · Isabela Silveira
 
-Site estático (HTML + CSS + JS puro, sem build). Pronto para GitHub Pages.
+Site do meu portfolio de Product Design, em português e inglês.
 
-## Ver localmente
-    cd portfolio && python3 -m http.server 8000
-Abra http://localhost:8000
+**No ar:** https://isasilveira-pd.github.io · **English:** https://isasilveira-pd.github.io/en/
 
-## Estrutura
-- index.html, sobre.html, case-*.html, 404.html
-- assets/css/tokens.css: paleta, fontes, espaçamentos (edite aqui)
-- assets/css/style.css: estilos; assets/js/main.js: animações, índice lateral do case
+Site estático (HTML, CSS e JavaScript puros), publicado com GitHub Pages. Não precisa de instalação nem de build.
 
-## Paleta e fonte
-- Cores: `--palette-1..5` em tokens.css. Para testar outra, adicione um bloco `[data-palette="nome"]` e abra `?palette=nome`.
-- Fonte: Outfit (Google Fonts). Alternativas: Jost, Urbanist, League Spartan. Troque o link nos HTML e `--font-display/--font-body`.
+## Páginas
 
-## Imagens (nome dos arquivos)
-Cada espaço vazio mostra um rótulo com o nome esperado. Coloque os arquivos em:
-- assets/img/biometria/ (hero.png, pilares-jornadas.png, ...)
-- assets/img/payoffice/ (hero.png, mercado.png, webhook.png, ...)
-- assets/img/accesspass/, assets/img/covers/ (biometria.jpg, payoffice.jpg, accesspass.jpg), assets/img/isabela.jpg
+| Página | Português | Inglês |
+| --- | --- | --- |
+| Home | `index.html` | `en/index.html` |
+| Sobre | `sobre.html` | `en/sobre.html` |
+| Case: verificação biométrica por palma | `case-biometria.html` | `en/case-biometria.html` |
+| Case: Split SaaS | `case-split-saas.html` | `en/case-split-saas.html` |
+| Página não encontrada | `404.html` | `404.html` (o idioma muda sozinho) |
 
-## Pendências
-    grep -rn 'class="todo"' *.html
-Substitua cada bloco tracejado pelo texto final e apague o bloco.
+`case-payoffice.html` só redireciona o endereço antigo para o case Split SaaS.
 
-## Checklist de confidencialidade
-- O repositório e o site do GitHub Pages são públicos.
+## Pastas
+
+- `assets/css/portfolio.css`: cores, tipografia, espaçamentos e componentes. Os tokens ficam no começo do arquivo.
+- `assets/js/portfolio.js`: menu, animações, vídeos e a demo da Palm.
+- `assets/demo/split.html`: demo interativa "Aprove um split".
+- `assets/img/` e `assets/video/`: imagens e vídeos. Quando a peça tem versão por idioma, o nome termina em `-pt` ou `-en`.
+- `assets/fonts/`: Instrument Serif, Inter, JetBrains Mono e Archivo, servidas pelo próprio site.
+
+Sobraram do site anterior e não aparecem mais nas páginas: `assets/css/style.css`, `assets/css/tokens.css`, `assets/js/main.js` e as pastas `accesspass`, `biometria`, `covers` e `payoffice` em `assets/img/`.
+
+## Ver no computador
+
+    python3 -m http.server 8000
+
+Depois, abra http://localhost:8000
+
+## Trocar uma imagem ou um vídeo
+
+1. Salve o arquivo novo com o mesmo nome do atual, na mesma pasta.
+2. Faça o commit e o push para a `main`. O GitHub Pages publica em alguns minutos.
+
+## Antes de publicar
+
+- O repositório e o site são públicos.
 - Sem nome de fabricante, cliente ou parceiro no case de biometria.
 - Números (ex.: R$ 7.900) só com autorização da empresa.
 - Sem telas com dados reais.
-
-## Publicar no GitHub Pages
-1. Crie o repositório `SEU-USUARIO.github.io` (URL fica https://SEU-USUARIO.github.io) ou outro nome (URL com /nome/).
-2. No terminal, dentro da pasta:
-       git init && git add . && git commit -m "Portfólio"
-       git branch -M main
-       git remote add origin https://github.com/SEU-USUARIO/SEU-REPO.git
-       git push -u origin main
-3. No GitHub: Settings → Pages → Source: Deploy from a branch → main / (root) → Save.
-4. Aguarde 1–2 min. Domínio próprio: Settings → Pages → Custom domain (e configure o DNS).
-5. Em repositório de projeto, ajuste os caminhos absolutos do 404.html.
