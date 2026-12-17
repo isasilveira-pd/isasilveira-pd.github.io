@@ -30,7 +30,7 @@ Sobraram do site anterior e não aparecem mais nas páginas: `assets/css/style.c
 
 ## Estatísticas
 
-Google Analytics 4 (`G-H9TLDD67L6`), configurado no fim de `assets/js/portfolio.js`. Só mede em isasilveira-pd.github.io. Não grava cookies para visitantes do Reino Unido, Espaço Econômico Europeu e Suíça, e o rodapé traz a opção de não ser contado.
+Google Analytics 4 (`G-H9TLDD67L6`), com a tag no `<head>` de cada página e os cliques no fim de `assets/js/portfolio.js`. Só mede em isasilveira-pd.github.io. Não grava cookies para visitantes do Reino Unido, Espaço Econômico Europeu e Suíça, e o rodapé traz a opção de não ser contado.
 
 ## Ver no computador
 
