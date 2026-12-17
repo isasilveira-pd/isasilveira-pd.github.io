@@ -28,6 +28,10 @@ Site estático (HTML, CSS e JavaScript puros), publicado com GitHub Pages. Não 
 
 Sobraram do site anterior e não aparecem mais nas páginas: `assets/css/style.css`, `assets/css/tokens.css`, `assets/js/main.js` e as pastas `accesspass`, `biometria`, `covers` e `payoffice` em `assets/img/`.
 
+## Estatísticas
+
+Google Analytics 4 (`G-H9TLDD67L6`), configurado no fim de `assets/js/portfolio.js`. Só mede em isasilveira-pd.github.io. Não grava cookies para visitantes do Reino Unido, Espaço Econômico Europeu e Suíça, e o rodapé traz a opção de não ser contado.
+
 ## Ver no computador
 
     python3 -m http.server 8000

@@ -235,4 +235,6 @@ html[lang="pt-BR"] .v-en,html[lang=en] .v-pt{display:none}
 .e404{min-height:100vh;min-height:100svh;display:grid;align-items:center;padding:140px 0 80px}.e404 h1{font-size:var(--display);line-height:.9;letter-spacing:-.03em;margin:24px 0 40px;text-wrap:balance}
 .e404 .mono{color:var(--accent)}.e404 .x{font-size:var(--body-lg);line-height:1.45;color:var(--text-2);max-width:30ch}.e404 .ir{display:flex;flex-wrap:wrap;gap:24px 48px;margin-top:56px}
 /* Links do rodapé com área de toque folgada no celular */
-@media(max-width:720px){.foot .end a{margin:0}.foot .end>div{row-gap:0}}
+@media(max-width:720px){.foot .end a{margin:0}.foot .end>div{row-gap:0;align-items:center}}
+/* Frase sobre as estatísticas, no fim do rodapé */
+.conta{margin-top:32px;font:400 13px/1.5 var(--sans);color:var(--inv-2)}.conta button{font:inherit;color:inherit;background:none;border:0;padding:8px 0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}.conta button:hover{color:var(--inv-text)}

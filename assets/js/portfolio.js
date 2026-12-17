@@ -91,3 +91,31 @@ if(fr){const ok=$('#sCta'),re=$('#sReset'),st=$('#sMsg'),li=$$('#sSteps li');let
   document.addEventListener('pointerdown',()=>send('solta'));
   new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)send('solta')}),{threshold:.5}).observe($('.fone'))}
 }
+
+/* Estatísticas (Google Analytics 4)
+   - só mede no endereço público, nunca na prévia ou no computador local
+   - sem cookies no Reino Unido, Espaço Econômico Europeu e Suíça; sem anúncios em lugar nenhum
+   - respeita a recusa feita no rodapé e o sinal de privacidade do navegador (GPC) */
+{const GA='G-H9TLDD67L6',K='sem-estatisticas',cx=document.querySelector('#conta');
+  let fora=false;try{fora=localStorage.getItem(K)==='1'}catch{}
+  const gpc=navigator.globalPrivacyControl===true,publico=location.hostname==='isasilveira-pd.github.io';
+  window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
+  let ligado=false;
+  const liga=()=>{if(ligado||!publico||gpc||fora)return;ligado=true;
+    const neg={analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'};
+    gtag('consent','default',{...neg,region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+    gtag('consent','default',{...neg,analytics_storage:'granted'});
+    gtag('js',new Date);gtag('config',GA,{allow_google_signals:false,allow_ad_personalization_signals:false});
+    const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA;document.head.append(s)};
+  const conta=(nome,p={})=>{if(ligado&&!fora)gtag('event',nome,p)},uma=new Set,vez=n=>{if(!uma.has(n)){uma.add(n);conta(n)}};
+  if(document.readyState==='complete')setTimeout(liga,600);else addEventListener('load',()=>setTimeout(liga,600),{once:true});
+  document.addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;const h=a.getAttribute('href')||'';
+    if(h.includes('linkedin.com'))conta('clique_linkedin');else if(h.startsWith('mailto:'))conta('clique_email');else if(a.closest('.tools'))conta('troca_idioma')},true);
+  const sr=document.querySelector('.reel video');if(sr)sr.addEventListener('play',()=>vez('showreel_play'));
+  if(document.querySelector('#auto')){const d=document.querySelector('#demo');if(d)['pointerdown','keydown'].forEach(t=>d.addEventListener(t,e=>{if(e.type!=='keydown'||e.key!=='Tab')vez('demo_palm')}))}
+  addEventListener('message',e=>{if(e.data&&e.data.split&&e.data.cur>0)vez('demo_split')});
+  if(cx){const tx=cx.querySelector('span'),b=cx.querySelector('button'),t0=tx.textContent,b0=b.textContent;
+    const mostra=()=>{if(gpc){tx.textContent=cx.dataset.off;b.hidden=true;return}tx.textContent=fora?cx.dataset.off:t0;b.textContent=fora?cx.dataset.volta:b0;window['ga-disable-'+GA]=fora};
+    b.addEventListener('click',()=>{fora=!fora;try{fora?localStorage.setItem(K,'1'):localStorage.removeItem(K)}catch{}
+      if(fora)document.cookie.split(';').map(c=>c.split('=')[0].trim()).filter(n=>/^_ga/.test(n)).forEach(n=>['',';domain='+location.hostname,';domain=.'+location.hostname].forEach(d=>document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+d));
+      mostra();if(!fora)liga()});mostra()}}
