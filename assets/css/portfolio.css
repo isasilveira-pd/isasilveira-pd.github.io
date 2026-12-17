@@ -94,7 +94,7 @@ a{color:inherit;text-decoration:none}img,video,svg{display:block;max-width:100%}
 @media(max-width:720px){
  .hero{height:860px;--u:1px}
  .hero .bio{left:20px;top:104px;width:calc(100% - 40px);font-size:18px}
- .hero{--fw:min(64vw,320px);--fh:min(85vw,426px);--fx:calc(100vw - var(--fw));--fy:290px;--mx:20px;--my:380px;--mw:104px;--mh:300px;--nx:20px;--ny:488px;--nf:clamp(68px,20vw,96px)}
+ .hero{--fw:min(64vw,320px);--fh:min(85vw,426px);--fx:calc(100vw - var(--fw));--fy:290px;--mx:20px;--my:622px;--mw:104px;--mh:300px;--nx:20px;--ny:488px;--nf:clamp(68px,20vw,96px)}
  .hero :is(h1,.win b){white-space:normal;width:min-content}
  .hero .r1{display:none}.hero .r2{left:20px;top:662px;width:calc(100% - 40px)}.hero .r3{left:calc(100% - 90px);top:632px;height:60px}
  .hero .pill{left:20px;top:684px}
