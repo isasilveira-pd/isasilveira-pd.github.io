@@ -41,6 +41,12 @@ $$('.carrossel').forEach(k=>{const t=k.querySelector('.vids'),bs=$$('.setas butt
   bs.forEach(b=>b.addEventListener('click',()=>t.scrollBy({left:passo()*b.dataset.d,behavior:calm?'auto':'smooth'})));
   t.addEventListener('scroll',up,{passive:true});addEventListener('resize',up);up()});
 
+/* Mídia pesada só depois que a página carregou */
+const pronta=f=>document.readyState==='complete'?f():addEventListener('load',()=>setTimeout(f,60),{once:true});
+/* Capas dos vídeos: carregam pouco antes de aparecer */
+const capa=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on){(v.matches('video')?[v]:$$('video',v)).forEach(o=>o.poster=o.dataset.poster);capa.unobserve(v)}}),{rootMargin:'900px 400px'});
+$$('video[data-poster]').forEach(v=>capa.observe(v.closest('.vids')||v));
+
 /* Animações: tocam quando aparecem na tela; a pessoa pode pausar e ligar o som */
 const vo=new IntersectionObserver(es=>es.forEach(({target:v,isIntersecting:on})=>{if(on&&!v.stop)v.play().catch(()=>{});else if(!on){v.pause();if(!v.muted){v.muted=true;v.dispatchEvent(new Event('mudo'))}}}),{threshold:.3});
 /* Showreel e vídeos das PoCs: param quando saem da tela e não voltam sozinhos */
@@ -53,11 +59,14 @@ $$('.loop').forEach(f=>{const v=f.querySelector('video'),p=f.querySelector('.pp'
   p.addEventListener('click',()=>{v.stop=!v.paused;v.paused?v.play().catch(()=>{}):v.pause()});
   if(s)s.addEventListener('click',()=>{v.muted=!v.muted;set(s,!v.muted);if(v.paused){v.stop=false;v.play().catch(()=>{})}});
   if(s)v.addEventListener('mudo',()=>set(s,false));
-  vo.observe(v)});
+  pronta(()=>vo.observe(v))});
 
 /* Terminal do topo: imagem animada com transparência; pausar troca pela versão parada */
 const ha=$('#heroAnim');
-if(ha){const b=$('#heroPP'),poe=on=>{ha.src=on?ha.dataset.anim:ha.dataset.parado;b.classList.toggle('on',on);b.setAttribute('aria-label',on?b.dataset.on:b.dataset.off)};b.addEventListener('click',()=>poe(!b.classList.contains('on')));if(calm)poe(false)}
+if(ha){const b=$('#heroPP'),anim=innerWidth*devicePixelRatio<1300&&innerWidth<721?ha.dataset.animP:ha.dataset.anim;let vez=0;
+  const poe=on=>{const n=++vez,u=on?anim:ha.dataset.parado;b.classList.toggle('on',on);b.setAttribute('aria-label',on?b.dataset.on:b.dataset.off);
+    const i=new Image;i.src=u;i.decode().catch(()=>{}).then(()=>{if(n===vez)ha.src=u})};
+  b.addEventListener('click',()=>poe(!b.classList.contains('on')));if(calm)poe(false);else pronta(()=>poe(true))}
 
 /* Showreel: o play da capa e o botão "Assistir resumo" do topo */
 const reel=$('.reel');
